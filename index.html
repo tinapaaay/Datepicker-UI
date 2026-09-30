@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Datepicker UI</title>
+  <meta
+    name="description"
+    content="A static datepicker user interface built with HTML and CSS."
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="datepicker-demo">
+    <h1>Select a date</h1>
+    <p>A static datepicker interface made with HTML and CSS.</p>
+
+    <div class="datepicker">
+      <label for="selected-date">Date</label>
+
+      <div class="date-input">
+        <input
+          type="text"
+          id="selected-date"
+          placeholder="dd / mm / yyyy"
+          aria-label="Selected date"
+        >
+        <span aria-hidden="true">🗓️</span>
+      </div>
+
+      <section class="calendar" aria-label="October 2026 calendar">
+        <header class="calendar-header">
+          <button type="button" aria-label="Previous month">‹</button>
+          <h2>October 2026</h2>
+          <button type="button" aria-label="Next month">›</button>
+        </header>
+
+        <div class="weekdays" aria-hidden="true">
+          <span>Sun</span>
+          <span>Mon</span>
+          <span>Tue</span>
+          <span>Wed</span>
+          <span>Thu</span>
+          <span>Fri</span>
+          <span>Sat</span>
+        </div>
+
+        <div class="days">
+          <span class="empty"></span>
+          <span class="empty"></span>
+          <span class="empty"></span>
+          <span class="empty"></span>
+
+          <button type="button" class="selected-date">1</button>
+          <button type="button">2</button>
+          <button type="button">3</button>
+          <button type="button">4</button>
+          <button type="button">5</button>
+          <button type="button">6</button>
+          <button type="button">7</button>
+          <button type="button">8</button>
+          <button type="button">9</button>
+          <button type="button">10</button>
+          <button type="button">11</button>
+          <button type="button">12</button>
+          <button type="button">13</button>
+          <button type="button">14</button>
+          <button type="button">15</button>
+          <button type="button">16</button>
+          <button type="button">17</button>
+          <button type="button">18</button>
+          <button type="button">19</button>
+          <button type="button">20</button>
+          <button type="button">21</button>
+          <button type="button">22</button>
+          <button type="button">23</button>
+          <button type="button">24</button>
+          <button type="button">25</button>
+          <button type="button">26</button>
+          <button type="button">27</button>
+          <button type="button">28</button>
+          <button type="button">29</button>
+          <button type="button">30</button>
+          <button type="button">31</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
