@@ -2,6 +2,8 @@
 
 A static and responsive datepicker user interface built with HTML and CSS.
 
+**Live site:** [https://tinapaaay.github.io/Datepicker-UI/](https://tinapaaay.github.io/Datepicker-UI/)
+
 This project displays a date input and a monthly calendar layout. It is not functional yet—the date buttons and month arrows are only visual. JavaScript can be added later to make the datepicker interactive.
 
 ## Features
